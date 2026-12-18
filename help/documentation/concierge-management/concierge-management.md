@@ -5,9 +5,9 @@ toc: true
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 91cbec8d6f4e4800e3bdc8c8f60bfe9ed168a963
+source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
 workflow-type: tm+mt
-source-wordcount: '1702'
+source-wordcount: '1955'
 ht-degree: 1%
 ---
 
@@ -42,7 +42,7 @@ Criar um concierge a partir de um único URL do site é o ponto de partida recom
 
 1. Aguarde o sistema aplicar a configuração de linha de base. O sistema também cria um estilo visual padrão usando cores e fontes desenhadas no site e ativa habilidades e integrações de linha de base, como uma habilidade geral de pergunta e resposta conectada ao conteúdo do site.
 
-1. Testar o concierge na visualização. As visualizações para desktop e dispositivos móveis estão disponíveis. Selecione **Novo** para reiniciar uma conversa de teste.
+1. Testar o concierge na visualização. As visualizações para desktop e dispositivos móveis estão disponíveis. Select **Novo** para reiniciar uma conversa de teste.
 
 >[!IMPORTANT]
 >
@@ -69,7 +69,7 @@ Uma integração pode atender a várias habilidades, e uma habilidade pode usar 
 
 ## Configurar integrações
 
-Selecione **Procurar Integrações** para exibir o catálogo de integração disponível.
+**Procurar Integrações** do Select para exibir o catálogo de integração disponível.
 
 | Integração | Finalidade | Notas |
 |---|---|---|
@@ -99,7 +99,7 @@ Selecione **Procurar Integrações** para exibir o catálogo de integração dis
 
 ## Configurar habilidades
 
-As habilidades determinam o que um porteiro pode fazer pelos visitantes. Selecione **Procurar Habilidades** para exibir o catálogo de habilidades disponível.
+As habilidades determinam o que um porteiro pode fazer pelos visitantes. **Procurar Habilidades** do Select para exibir o catálogo de habilidades disponível.
 
 | Habilidade | Finalidade | Integração ou configuração necessária |
 |---|---|---|
@@ -119,7 +119,7 @@ As habilidades determinam o que um porteiro pode fazer pelos visitantes. Selecio
 
 1. Revise e edite as instruções iniciais da habilidade, conforme necessário.
 
-1. Selecione **Salvar** e teste a alteração na visualização ao vivo.
+1. Select **Salve** e teste a alteração na pré-visualização ao vivo.
 
 >[!TIP]
 >
@@ -139,6 +139,24 @@ A mesma área também inclui o seguinte conteúdo editável:
 
 - **Medidas de proteção:** comportamentos ou tópicos que o concierge deve evitar.
 - **Sugestões:** Acompanhe as ideias do prompt que podem ser mostradas após uma resposta.
+
+## Melhorar respostas usando conversas e avaliações
+
+Use conversas com visitantes e feedback para identificar onde o Brand Concierge precisa de conteúdo de origem mais claro ou instruções mais específicas. Isso conecta a revisão contínua com as ferramentas de configuração e teste no Composer.
+
+Para uma concierge já ativa, valide as alterações em um ambiente de teste antes de aplicá-las à produção.
+
+1. [Revise as transcrições e os comentários da conversa](../analytics/analytics.md#review-conversation-transcripts) para entender o que os visitantes perguntam e onde as respostas precisam ser aprimoradas. Procure perguntas recorrentes, informações ausentes ou respostas que não sigam as instruções desejadas.
+
+1. Identifique se a lacuna está na informação disponível para o concierge ou em como ele deve responder. Atualize a [fonte de conhecimento](../knowledge-sources/knowledge-sources.md) relevante quanto a conteúdo ausente ou impreciso, ou refine as instruções de concierge para estrutura de resposta, diretrizes de marca e tópicos a serem evitados.
+
+1. Salve as atualizações da fonte de conhecimento e das instruções no Composer. Salvar essas alterações não requer a reimplantação do código do site. Permita que qualquer processamento de fonte de conhecimento necessário seja concluído antes de testar as respostas que dependem do conteúdo atualizado. Esta orientação se aplica às alterações na fonte de conhecimento e na instrução, não às alterações no cliente da Web ou no código de integração.
+
+1. Teste as alterações salvas na visualização ao vivo e use [conjuntos de avaliação](../evaluation/evaluation.md) para comparar as respostas com as esperadas. Inclua perguntas representativas das conversas analisadas, revise os resultados sinalizados e refine, salve e teste novamente a configuração, conforme necessário.
+
+>[!TIP]
+>
+>Se sua equipe tiver consultas de pesquisa no site disponíveis, revise consultas não identificadas manualmente para identificar as informações de que os visitantes precisam e as lacunas no conteúdo. As consultas dos representantes da Select são perguntas de avaliação e fornecem as respostas esperadas com base em suas fontes de conhecimento.
 
 ## Configurar tom e voz
 
@@ -160,11 +178,11 @@ As configurações de estilo visual controlam a aparência do concierge, incluin
 - Texto do aviso legal
 - Cores do cartão
 
-Edite as configurações na interface do usuário e use a pré-visualização ao vivo para revisar as alterações. Selecione **Salvar** para tornar as alterações permanentes.
+Edite as configurações na interface do usuário e use a pré-visualização ao vivo para revisar as alterações. Select **Salve** para tornar as alterações permanentes.
 
 ## Configurar componentes do chat
 
-Os componentes de Chat controlam os elementos individuais que os visitantes veem na janela de chat. Selecione um componente na interface para abrir as configurações em um painel lateral.
+Os componentes de Chat controlam os elementos individuais que os visitantes veem na janela de chat. Select um componente na interface do usuário para abrir as configurações em um painel lateral.
 
 | Componente | O que ele controla |
 |---|---|
@@ -195,7 +213,7 @@ Para obter o procedimento completo, consulte [Chat ao vivo e reserva de reunião
 
 1. [Ativar chat ao vivo e reserva de reunião](../sales-handoff/configure-in-composer.md) — conecte as integrações da **[!UICONTROL Reserva de Reunião]** e do **[!UICONTROL Chat ao Vivo]** e ative a habilidade **[!UICONTROL Transmissão para vendas]**.
 
-1. Selecione **Simular** para testar a experiência completa. Insira uma pergunta de exemplo e confirme se ela é direcionada para o fluxo correto de habilidades e engajamento.
+1. Select **Simular** para testar a experiência completa. Insira uma pergunta de exemplo e confirme se ela é direcionada para o fluxo correto de habilidades e engajamento.
 
 ### Comportamento após a implantação
 
