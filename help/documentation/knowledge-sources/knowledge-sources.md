@@ -1,13 +1,12 @@
 ---
 title: Criar e gerenciar fontes de conhecimento para o Brand Concierge
 description: Saiba como criar fontes de conhecimento do AEM Sites, de Links de sites e de Catálogos de produtos para o Brand Concierge, monitorar o status do processamento e resolver problemas de rastreo.
-hide: true
 product_v2:
   - id: b6ee73fe-bdc6-47d9-99a2-80194514dd40
     internal-label: Brand Concierge
-source-git-commit: 3ca4b47d82dc8992903da3f48062c5fb76c7e6be
+source-git-commit: 79bc10f81631c3a1bc6a99f5c0aa63b4aade8e5e
 workflow-type: tm+mt
-source-wordcount: '856'
+source-wordcount: '984'
 ht-degree: 1%
 ---
 
@@ -15,7 +14,7 @@ ht-degree: 1%
 
 Uma fonte de conhecimento é o conteúdo que um concierge pode usar ao responder perguntas do visitante. Cada concierge requer pelo menos uma fonte de conhecimento configurada. As fontes de conhecimento são criadas de maneira independente e podem ser reutilizadas em várias concierges.
 
-Um concierge responde a perguntas usando apenas suas fontes de conhecimento configuradas. Ela não responde do conhecimento geral do mundo.
+O Brand Concierge usa IA gerativa para compor respostas para perguntas do visitante das fontes de conhecimento configuradas do concierge. Ela não responde do conhecimento geral do mundo. As fontes configuradas fornecem informações para respostas; elas não definem um script fixo. Por exemplo, incluir o conteúdo das perguntas frequentes em uma fonte de conhecimento não garante que o concierge repita uma resposta de perguntas frequentes palavra por palavra.
 
 >[!NOTE]
 >
@@ -39,10 +38,10 @@ O Brand Concierge oferece suporte aos seguintes tipos de fonte de conhecimento:
 
 Use uma fonte de conhecimento da AEM Sites quando o cliente já usar o AEM Sites as a Cloud Service com a IA de conteúdo ativada.
 
-1. Selecione a **Build Knowledge Source**.
+1. Select **Criar Source De Conhecimento**.
 1. Selecione **AEM Sites** e **Continue**.
 1. Insira um nome e uma descrição para a fonte de conhecimento. Por exemplo, use `My main website` como o nome.
-1. Selecione um índice da IA de conteúdo na lista. A lista é preenchida a partir da instância do AEM Sites as a Cloud Service.
+1. Select um índice da IA de conteúdo existente na lista. A lista é preenchida a partir da instância do AEM Sites as a Cloud Service.
 1. Selecione **Salvar**.
 
 Essa integração nativa disponibiliza o conteúdo atualizado do AEM Sites para o Brand Concierge automaticamente. Não é necessário um rastreo separado ou uma etapa de atualização.
@@ -51,7 +50,7 @@ Essa integração nativa disponibiliza o conteúdo atualizado do AEM Sites para 
 
 Use uma fonte de conhecimento de Links de Site para um site rastreável. Essa opção funciona em sites criados em qualquer plataforma e é a opção recomendada para a maioria dos usuários iniciantes.
 
-1. Selecione a **Build Knowledge Source**.
+1. Select **Criar Source De Conhecimento**.
 1. Escolha **Links do Site** e selecione **Continuar**.
 1. Insira um nome para a fonte de conhecimento.
 1. Adicione as fontes de conteúdo usando um dos seguintes métodos:
@@ -61,9 +60,11 @@ Use uma fonte de conhecimento de Links de Site para um site rastreável. Essa op
    - **Carregamento de CSV:** baixe o arquivo de exemplo, adicione as URLs e carregue o arquivo CSV concluído.
 
 1. (Opcional) Agende uma frequência de atualização, como semanalmente, em um dia e hora especificados, para manter a fonte de conhecimento atualizada à medida que o site muda.
-1. Selecione **Adicionar** ou **Criar**.
+1. Select **Adicionar** ou **Criar**.
 
-O sistema rastrea os URLs especificados e remove seu conteúdo para criar a fonte de conhecimento.
+Ao criar uma fonte de conhecimento de Links de site no Brand Concierge, o sistema rastrea os URLs fornecidos individualmente, em um arquivo CSV ou por um mapa de site e usa o conteúdo para criar a fonte de conhecimento. Os URLs fornecidos podem apontar para páginas da Web ou documentos do PDF.
+
+Os Links do site não seguem automaticamente todos os links em uma página fornecida para assimilar o site inteiro. Por exemplo, adicionar um URL de página não inclui uma PDF simplesmente porque a página está vinculada a ela. Para incluir esse documento, adicione o URL do PDF individualmente, no arquivo CSV ou por meio do mapa de site.
 
 >[!TIP]
 >
@@ -75,10 +76,10 @@ Use uma fonte de conhecimento do Catálogo de produtos para clientes com um conj
 
 Quando uma resposta de concierge faz referência a um produto, o catálogo de produtos pode fornecer um deep link para a página do produto e ativar um cartão de produto. Um cartão de produto pode incluir uma imagem, título, descrição e um ou dois botões.
 
-1. Selecione a **Build Knowledge Source**.
+1. Select **Criar Source De Conhecimento**.
 1. Escolha o **Catálogo de Produtos** e selecione **Continuar**.
 1. Insira um nome para a fonte de conhecimento. Por exemplo, use `My product catalog - US region` como o nome.
-1. Selecione um esquema. O esquema define quais campos de produto (como imagem, título, descrição e botões) são exibidos e onde os botões são vinculados.
+1. Select um esquema. O esquema define quais campos de produto (como imagem, título, descrição e botões) são exibidos e onde os botões são vinculados.
 1. Baixe a planilha de amostra do esquema selecionado.
 1. Adicione os dados do produto à planilha e faça upload deles.
 1. Selecione **Salvar**.
@@ -110,7 +111,7 @@ A página de detalhes da fonte de conhecimento fornece informações como:
 Se uma fonte de conhecimento mostrar um status de sucesso parcial, use o relatório de problemas para identificar os URLs que não puderam ser processados.
 
 1. Abra a página de detalhes da fonte de conhecimento.
-1. Selecione **Corrigir Problemas** para baixar um arquivo contendo URLs corrompidas ou que não puderam ser removidas, juntamente com seus detalhes de erro.
+1. **Corrigir Problemas** do Select para baixar um arquivo contendo URLs corrompidas ou que não puderam ser removidas, juntamente com seus detalhes de erro.
 1. Corrija os URLs inválidos ou remova-os da lista de origem.
 1. Carregue a lista de URLs corrigida novamente, se aplicável.
 1. Solicite o reprocessamento para que o conteúdo corrigido seja adicionado à fonte de conhecimento.
